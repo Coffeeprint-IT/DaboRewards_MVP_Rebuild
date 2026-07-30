@@ -1,0 +1,78 @@
+@import 'tailwindcss' source(none);
+@source '../**/*.{js,ts,jsx,tsx}';
+@source '../../../../packages/ui/src/**/*.{js,ts,jsx,tsx}';
+
+@import 'tw-animate-css';
+
+/* Hide scrollbars while keeping scroll behaviour — used by the desktop phone
+   frame and the horizontal campaign carousel. */
+@utility scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Notification bell attention animation. Pure CSS, single transform property
+   (GPU-friendly), with long rest gaps so it's cheap on low-end devices.
+   Disabled when the user prefers reduced motion. */
+@keyframes bell-swing {
+  0%, 65%, 100% { transform: rotate(0deg); }
+  70%  { transform: rotate(12deg); }
+  76%  { transform: rotate(-10deg); }
+  82%  { transform: rotate(8deg); }
+  88%  { transform: rotate(-6deg); }
+  94%  { transform: rotate(3deg); }
+}
+@utility animate-bell {
+  transform-origin: top center;
+  animation: bell-swing 2.8s ease-in-out infinite;
+  will-change: transform;
+}
+@media (prefers-reduced-motion: reduce) {
+  .animate-bell {
+    animation: none;
+  }
+}
+
+/* Bottom-sheet entrance (reward ecosystem explainer). Slides up from the
+   bottom edge; harmless if referenced before defined. */
+@keyframes slideUp {
+  from { transform: translateY(100%); }
+  to   { transform: translateY(0); }
+}
+
+/* Real-time activity ticker (Mission page). The track renders TWO identical
+   copies of the items; translating by -50% scrolls exactly one copy, so the
+   loop is seamless. Pause-on-hover is applied via a Tailwind hover variant. */
+@keyframes ticker-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+@utility animate-ticker {
+  animation: ticker-scroll 38s linear infinite;
+  will-change: transform;
+}
+@media (prefers-reduced-motion: reduce) {
+  .animate-ticker {
+    animation: none;
+  }
+}
+
+/* Floating game button — gentle bob so Home reads as an interactive game app. */
+@keyframes gameBob {
+  0%, 100% { transform: translateY(0) rotate(-3deg); }
+  50%      { transform: translateY(-6px) rotate(3deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .animate-\[gameBob_2\.4s_ease-in-out_infinite\] { animation: none; }
+}
+
+/* Hide scrollbar for horizontal carousels (jackpot teaser). */
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* iOS focus-zoom is prevented via the viewport meta (maximum-scale=1), so we no
+   longer force a 16px font-size on inputs (which shrank large fields like the
+   OTP code box). */

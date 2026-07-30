@@ -1,0 +1,22 @@
+User-agent: *
+
+# Public pages — indexable
+Allow: /
+Allow: /login
+Allow: /register
+Allow: /q/
+Allow: /campaigns
+Allow: /partners
+
+# Private app routes — authenticated only, no indexing
+Disallow: /home
+Disallow: /scan
+Disallow: /rewards
+Disallow: /account
+Disallow: /mission
+Disallow: /game
+Disallow: /campaigns/
+Disallow: /notifications
+Disallow: /offline
+
+Sitemap: https://daborewards.com/sitemap.xml

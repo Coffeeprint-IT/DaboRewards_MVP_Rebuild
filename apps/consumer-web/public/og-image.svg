@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8215E8"/>
+      <stop offset="100%" stop-color="#4A1BA0"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- Subtle dot grid -->
+  <pattern id="dots" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+    <circle cx="20" cy="20" r="1.5" fill="#FFFFFF" opacity="0.08"/>
+  </pattern>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+
+  <!-- Decorative card blur -->
+  <rect x="680" y="60" width="460" height="510" rx="32" fill="url(#card)"/>
+  <rect x="700" y="80" width="420" height="470" rx="24" fill="url(#card)"/>
+
+  <!-- D lettermark -->
+  <rect x="720" y="140" width="180" height="180" rx="36" fill="#FFFFFF" opacity="0.15"/>
+  <text x="810" y="270" font-family="Georgia, serif" font-size="120" font-weight="700"
+        fill="#FEBF46" text-anchor="middle" dominant-baseline="auto">D</text>
+
+  <!-- QR icon hint (stylised) -->
+  <rect x="720" y="360" width="56" height="56" rx="8" fill="none" stroke="#FEBF46" stroke-width="4"/>
+  <rect x="732" y="372" width="32" height="32" rx="4" fill="#FEBF46" opacity="0.6"/>
+  <rect x="796" y="360" width="24" height="24" rx="4" fill="#FEBF46" opacity="0.5"/>
+  <rect x="796" y="392" width="24" height="24" rx="4" fill="#FEBF46" opacity="0.5"/>
+  <rect x="832" y="360" width="56" height="56" rx="8" fill="none" stroke="#FEBF46" stroke-width="4"/>
+  <rect x="844" y="372" width="32" height="32" rx="4" fill="#FEBF46" opacity="0.6"/>
+
+  <!-- Left side — headline -->
+  <!-- Brand name -->
+  <text x="80" y="220" font-family="system-ui, -apple-system, sans-serif" font-size="72"
+        font-weight="800" fill="#FFFFFF" letter-spacing="-2">DaboRewards</text>
+
+  <!-- Tagline -->
+  <text x="80" y="298" font-family="system-ui, -apple-system, sans-serif" font-size="48"
+        font-weight="600" fill="#FEBF46">Scan. Earn. Win.</text>
+
+  <!-- Divider -->
+  <rect x="80" y="340" width="80" height="4" rx="2" fill="#FFFFFF" opacity="0.4"/>
+
+  <!-- Sub copy -->
+  <text x="80" y="400" font-family="system-ui, -apple-system, sans-serif" font-size="30"
+        font-weight="400" fill="#FFFFFF" opacity="0.85">Malaysia's loyalty rewards platform.</text>
+  <text x="80" y="440" font-family="system-ui, -apple-system, sans-serif" font-size="30"
+        font-weight="400" fill="#FFFFFF" opacity="0.85">Scan QR codes at partner merchants</text>
+  <text x="80" y="480" font-family="system-ui, -apple-system, sans-serif" font-size="30"
+        font-weight="400" fill="#FFFFFF" opacity="0.85">to earn tokens &amp; win prizes.</text>
+
+  <!-- Domain -->
+  <text x="80" y="570" font-family="system-ui, -apple-system, sans-serif" font-size="26"
+        font-weight="500" fill="#FFFFFF" opacity="0.55">daborewards.com</text>
+</svg>

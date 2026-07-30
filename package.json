@@ -1,0 +1,21 @@
+{
+  "name": "dabo-rewards",
+  "private": true,
+  "version": "0.0.1",
+
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:consumer": "pnpm --filter consumer-web dev",
+    "dev:admin": "pnpm --filter admin-dashboard dev",
+    "build:consumer": "pnpm --filter consumer-web build",
+    "build:admin": "pnpm --filter admin-dashboard build",
+    "build": "pnpm --filter consumer-web build && pnpm --filter admin-dashboard build"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "typescript": "^5.7.2"
+  }
+}

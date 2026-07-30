@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Landing / homepage -->
+  <url>
+    <loc>https://daborewards.com/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Auth entry points -->
+  <url>
+    <loc>https://daborewards.com/login</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daborewards.com/register</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Public discovery: campaign listing (updated frequently) -->
+  <!-- Note: /campaigns/:id stays protected — user-specific entry actions -->
+  <url>
+    <loc>https://daborewards.com/campaigns</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Public discovery: merchant partners -->
+  <url>
+    <loc>https://daborewards.com/partners</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+</urlset>

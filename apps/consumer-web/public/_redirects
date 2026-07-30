@@ -1,0 +1,6 @@
+# Netlify / Cloudflare Pages — SPA routing
+# All paths fall through to index.html for client-side routing.
+# Domain-level redirect (daboreward.com → daborewards.com) must be
+# configured in your DNS/hosting provider settings as a 301 redirect.
+
+/*  /index.html  200

@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Vercel
+.vercel/
+
+# Environment
+.env
+.env.local
+.env.production
+.env.development
+
+# Build outputs
+.next/
+dist/
+build/
+
+# Logs
+*.log
+
+# Mac
+.DS_Store
+
+# Temporary
+tmp/
+temp/
+
+# Supabase
+supabase/.temp
+.vercel

@@ -1,0 +1,16 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"],
+      "@dabo/ui": ["../../packages/ui/src/index.ts"],
+      "@dabo/types": ["../../packages/types/src/index.ts"],
+      "@dabo/utils": ["../../packages/utils/src/index.ts"],
+      "@dabo/services": ["../../packages/services/src/index.ts"],
+      "@dabo/hooks": ["../../packages/hooks/src/index.ts"]
+    },
+    "noEmit": true
+  },
+  "include": ["src"]
+}
